@@ -1,5 +1,50 @@
 [
   {
+    "id": "a94635dc64f8a09bcb8e200e",
+    "title": "Approaching security as risks accelerate.",
+    "url": "https://lethain.com/security-strategy",
+    "sourceId": "lethain",
+    "sourceType": "newsletter",
+    "publishedAt": "2026-12-06T13:00:00+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "As is often the case recently, it’s been an interesting week on security with the NSA’s advisory , rampant speculation on Twitter, and the excellent writeup from Filippo Valsorda . Behind this specific issue, though, is an even more important theme: the rate of security findings is going to continue accelerating over the next several years, and every engineering organization has to figure out a st",
+    "author": null,
+    "tags": [
+      "EM"
+    ],
+    "learningTypes": [
+      "実践事例",
+      "考え方・フレームワーク"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null
+  },
+  {
+    "id": "b37d702104703192db181c26",
+    "title": "AIエージェントに仕事を任せた時点で、マネジメントは始まっている〜その役割を考えてみよう〜",
+    "url": "https://qiita.com/yo-okazawa/items/7db6b3809d35cd566bf0",
+    "sourceId": "qiita-em",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-06T08:10:44+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "AIに仕事を任せるとマネージャーの仕事が始まる AIエージェントに仕事を頼み、返ってくるのを待つ。出てきたものを確かめて、直してもらう。 この動きは、マネージャーがチームメンバーと仕事を進めるときと同じです。役職や年次に関係なく、AIに仕事を任せた人は、もうマネージャーの仕事を始めています。 この記事では、マネジメントの役割を5つの観点で簡易的にまとめていきます。 1. マネジメントはチームを通じて成果を出すこと マネージャーの成果は、自分が何を作ったかではなく、チームと、自分が影響を与えたほかのチームから何が出てきたかで測る。これが一般的な考え方です。式にすると、次のようになります。 マネージャーのアウトプット ＝ 自分の組織のアウトプット ＋ 自分が影響を及ぼす周りの組織のアウトプット ここで大事なのは、チームメンバーに任せることと、投げっぱなしにすることは違うという点です。チームの成",
+    "author": "Yoshinobu Okazawa",
+    "tags": [
+      "AI活用",
+      "EM"
+    ],
+    "learningTypes": [
+      "考え方・フレームワーク"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
+  },
+  {
     "id": "2ee1b9615a49d091674e949e",
     "title": "権限委譲を構造化する：次のEMを育てるための戦略",
     "url": "https://zenn.dev/team_soda/articles/1bfd0d9840887d",
@@ -17,7 +62,47 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 4
+    "likes": 6
+  },
+  {
+    "id": "891b2225db789102c30b3ce1",
+    "title": "EMが判断しなくていい組織を作る",
+    "url": "https://zenn.dev/hubble/articles/37d3397877defb",
+    "sourceId": "zenn-engineeringmanager",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-05T22:00:06+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "",
+    "author": "m0ric0",
+    "tags": [
+      "EM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 7
+  },
+  {
+    "id": "3034aabc1dc32588fe89e4b6",
+    "title": "Are You Suffering From AI Mania?",
+    "url": "https://www.youtube.com/shorts/Y-Gr-wmp9G4",
+    "sourceId": "yt-lenny",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-05T18:00:29+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "If you're shipping six releases in a single day, you might be suffering from AI mania | Simon Willison (Co-creator of Django)",
+    "author": "Lenny's Podcast",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i2.ytimg.com/vi/Y-Gr-wmp9G4/hqdefault.jpg",
+    "views": 1133
   },
   {
     "id": "93408fcc2603855bcb54cdef",
@@ -39,7 +124,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
-    "views": 1969
+    "views": 3301
   },
   {
     "id": "8a304f157dd9ee615e8a92d3",
@@ -59,7 +144,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/NCLFx6cEHbI/hqdefault.jpg",
-    "views": 1521
+    "views": 1895
   },
   {
     "id": "5551197f7ef1471619cf16a6",
@@ -122,7 +207,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 140
+    "bookmarks": 141
   },
   {
     "id": "ac36e6c911d7720a46fb9a65",
@@ -164,7 +249,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 174
+    "bookmarks": 175
   },
   {
     "id": "580b6273af688b2ddd01320d",
@@ -224,7 +309,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 11
+    "likes": 12
   },
   {
     "id": "896c9d39300eb3794b7791a5",
@@ -265,7 +350,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
-    "views": 80143
+    "views": 122140
   },
   {
     "id": "3bd2f12227b5250caeccb7a8",
@@ -286,7 +371,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 3
   },
   {
     "id": "7b5f30f96b1b12ffd5c452a3",
@@ -329,7 +414,49 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 5
+    "likes": 6
+  },
+  {
+    "id": "3a57d2d931d00032aadc847a",
+    "title": "その言葉は誰のもの？",
+    "url": "https://qiita.com/agekura/items/994020394b4d313fec0b",
+    "sourceId": "qiita-pdm",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-02T06:51:12+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "この記事は 株式会社カオナビ PdM Advent Calendar 2026 https://qiita.com/advent calendar/2026/kaonavi_pdm の6日目です。 はじめに カオナビで、評価ワークフローの機能「スマートレビュー」のPdMをしている上倉です。 もうすぐ入社して1年が経つのですが、私の仕事のやり方は生成AIによって激変し、AIとの付き合い方も変わったので、振り返ってみようと思います。 AIの活用に対して まず、お恥ずかしながら、入社前までの私は、IT業界にいながらAIをあまり使いこなせていませんでした。 仕事の基礎は、経験と修練を重ねて身につけた言語化の力だと思っており、AIが出力した文章を読むと、どこか自分の言葉ではないように感じて、結局は自分で書き直すことも多くありました。 前職では、メンバーが作った資料などをレビューすることがよくありまし",
+    "author": "agekura",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 2
+  },
+  {
+    "id": "b012501df1c6fe5c9f4ad3bf",
+    "title": "「設定するだけ」のはずが開発プロジェクトだった話",
+    "url": "https://qiita.com/HI_IT/items/44b5143a84fe03fe3e3d",
+    "sourceId": "qiita-productmanagement",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-02T06:37:52+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "この記事は 株式会社カオナビ PdM Advent Calendar 2026 https://qiita.com/advent calendar/2026/kaonavi_pdm の5日目です。 はじめに こんにちは。株式会社カオナビでプロダクトマネージャー（PdM）をしている伊藤です。ふだんは、タレントマネジメントシステム「カオナビ」の既存機能の改善を担当しています。 今年、「設定するだけ」だと思って始めたプロジェクトで、リリースを約1か月遅らせてしまいました。作る前に仕様を書いてレビューを受ける。詳しい人に話を聞く。ふだんの機能開発では当たり前にやっていることが、このプロジェクトでは抜けていました。振り返っていちばん強く思ったのは、「設定」という作業の分類にとらわれて、その外側にやるべき仕事があることに気づけなかった、ということです。 PdMはふだん、いつも誰かと一緒に仕事をしていま",
+    "author": "HI IT",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [
+      "実践事例"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
   },
   {
     "id": "3fe1ea663e189f3ed2f677ae",
@@ -349,7 +476,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 6
+    "likes": 7
   },
   {
     "id": "9512a261eb7778330a27b04b",
@@ -387,7 +514,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/150c22f157f7b0bf56bd92753e084f658faf71f8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ft8m8%2F20261202%2F20261202094236.png",
-    "bookmarks": 3
+    "bookmarks": 4
   },
   {
     "id": "be528e562cbf2f4c5814fb9a",
@@ -426,7 +553,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/teNenCF-q_E/hqdefault.jpg",
-    "views": 4454
+    "views": 4580
   },
   {
     "id": "70554687051a1c6607a82d6f",
@@ -491,7 +618,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/YaYiETcQ8KE/hqdefault.jpg",
-    "views": 29013
+    "views": 35981
   },
   {
     "id": "f381c03582ef9dc659d026ba",
@@ -511,7 +638,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QT_0SA-8EtQ/hqdefault.jpg",
-    "views": 3373
+    "views": 3446
   },
   {
     "id": "94e0a3e76260a051ae790c8d",
@@ -531,7 +658,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 8
+    "likes": 9
   },
   {
     "id": "55bcccd9db560e3d461755e5",
@@ -574,6 +701,28 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://substack-post-media.s3.amazonaws.com/public/images/5081832f-5e04-4e23-a876-8746092837ea_1456x1048.png"
+  },
+  {
+    "id": "3cfb2b9b5a0a1806cfcddcfa",
+    "title": "エンジニアにお客様と話してもらうのにビビっていたPdMが、本人たちと答え合わせしたら大間違いだった件",
+    "url": "https://qiita.com/Doi_02/items/3f157f12569f82f8d4c8",
+    "sourceId": "qiita-pdm",
+    "sourceType": "qiita",
+    "publishedAt": "2026-11-30T14:06:24+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-07T02:25:51+00:00",
+    "description": "はじめに この記事は 株式会社カオナビ PdM Advent Calendar 2026 の7日目です。 カオナビでスキル管理機能（アビリティマネージャー）とポジション管理機能（ポジションマッチング）のPdMをしている土井です。開発チームのマネージャーとPOも兼ねていて、いわゆる「PdMもやるしチームも見る」人です。 最初に白状すると、ついこの間まで、チームのエンジニアにお客様との会話を任せるのにビビっていました。 表向きは「エンジニアには開発に集中してほしい」。でも本音は、任せてうまくいくのか、メンバーを信頼しきれていなかったんだと思います。 今回はそのビビりの話と、メンバーに「実際どうだった？」と聞いてみたら想像と全然違った、という答え合わせの話を書きます。 お客様との場を一人で抱えているPdMやPOの方に、ちょっとでも届けばうれしいです。 1年前：お客様の前に出ていたのは、自分だけだ",
+    "author": "土井 航太",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 2
   },
   {
     "id": "84fdaa7ff5403b1960b9a85b",
@@ -700,7 +849,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 4
+    "likes": 5
   },
   {
     "id": "47aeb3644de2472f83ef6f1f",
@@ -764,7 +913,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/VsfzasDVzgQ/hqdefault.jpg",
-    "views": 3532
+    "views": 3569
   },
   {
     "id": "b1be13ff04af076252043bb7",
@@ -784,7 +933,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/WA7NMwz0n8Y/hqdefault.jpg",
-    "views": 1334
+    "views": 1337
   },
   {
     "id": "ec2e29cfd810bee75834c71e",
@@ -807,7 +956,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/Xg4ZULfkoX4/hqdefault.jpg",
-    "views": 5316
+    "views": 5348
   },
   {
     "id": "293a4f249dc5ce47284a21c4",
@@ -906,7 +1055,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/H1gRkTkEo7I/hqdefault.jpg",
-    "views": 3395
+    "views": 3417
   },
   {
     "id": "272a52f90faae6949345f007",
@@ -970,7 +1119,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
-    "views": 297955
+    "views": 304051
   },
   {
     "id": "009f6ae1480ffed7f3751baf",
@@ -1012,7 +1161,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QEFzvo0bLdY/hqdefault.jpg",
-    "views": 1719
+    "views": 1739
   },
   {
     "id": "e01b4332acd5f67ee8c7965b",
@@ -1032,7 +1181,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/2RI4s4F9slY/hqdefault.jpg",
-    "views": 247
+    "views": 248
   },
   {
     "id": "b4756f5935225ff20a37c223",
@@ -1156,7 +1305,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/52zX-vp0Ags/hqdefault.jpg",
-    "views": 2136
+    "views": 2140
   },
   {
     "id": "ac54a733f55fbb5b3a94319c",
@@ -1324,7 +1473,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/N-Xy9D9pB3c/hqdefault.jpg",
-    "views": 4819
+    "views": 4825
   },
   {
     "id": "1fb213aeb79ce6c833f953ca",
@@ -1346,7 +1495,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg",
-    "views": 5979
+    "views": 5987
   },
   {
     "id": "ec680f0cd74cd47643ac8b8a",
@@ -1524,7 +1673,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/LHPeLLjDHIQ/hqdefault.jpg",
-    "views": 7179
+    "views": 7191
   },
   {
     "id": "7ff7e722ee8d869313c9ea62",
@@ -1546,7 +1695,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/N25YtRKHf_A/hqdefault.jpg",
-    "views": 162
+    "views": 165
   },
   {
     "id": "7b156983757088ce739d178e",
@@ -1631,7 +1780,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/BFI2iykN0Yc/hqdefault.jpg",
-    "views": 10148
+    "views": 10235
   },
   {
     "id": "823401951f087b484d492550",
@@ -1757,7 +1906,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9iRM_Uu8Ir4/hqdefault.jpg",
-    "views": 94167
+    "views": 102570
   },
   {
     "id": "cdbbe1c185b53117107c3079",
@@ -1898,7 +2047,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/XVGqcrmj-q0/hqdefault.jpg",
-    "views": 493
+    "views": 494
   },
   {
     "id": "1861a933cb70cdcb24c87721",
@@ -1983,7 +2132,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/LDcRdpVvmgQ/hqdefault.jpg",
-    "views": 5930
+    "views": 5931
   },
   {
     "id": "c82fa432effadc049b9eb66f",
@@ -2297,7 +2446,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/z4Phtix6t5I/hqdefault.jpg",
-    "views": 276
+    "views": 277
   },
   {
     "id": "616b4ca6ce66cc7a11ec3fcd",
@@ -2795,7 +2944,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/bDB_ji_Gb0c/hqdefault.jpg",
-    "views": 4693
+    "views": 4696
   },
   {
     "id": "7788b12763a8e01bca917b9f",
@@ -3044,7 +3193,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/mEz1wqKQwcE/hqdefault.jpg",
-    "views": 4294
+    "views": 4306
   },
   {
     "id": "d1650ab87357953965466aba",
@@ -3327,7 +3476,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/d0e15c96df8d9c739675ce5a21f3fd3651f28207/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkhanake%2F20261020%2F20261020102243.png",
-    "bookmarks": 95
+    "bookmarks": 96
   },
   {
     "id": "3e7106033777395b3e2ef789",
@@ -8324,50 +8473,6 @@
     "bookmarks": 36
   },
   {
-    "id": "eb5e09855fa70646922c2f98",
-    "title": "新米マネージャーが、テックカンファレンスに初めて参加した話(EMConf2026参加レポート)",
-    "url": "https://qiita.com/maruyuki95/items/6610f6fc0d7cd364f12a",
-    "sourceId": "qiita-em",
-    "sourceType": "qiita",
-    "publishedAt": "2026-06-08T05:24:53+00:00",
-    "lang": "ja",
-    "tab": "ja",
-    "discoveredAt": "2026-10-24T02:33:38+00:00",
-    "description": "先日開催された EMConf2026 に参加してきました。 https://2026.emconf.jp/ 今年の1月から、マネージャーに任命されたため、世間のエンジニアリングマネージャーが、どのように役割を果たし、開発組織の価値を高めているのかを知りたいと思い、参加しました。 私にとって、初めてのテックカンファレンス参加だったため、参加前はかなり身構えていたのですが、実際に参加してみたら、とても実りの多い経験でした。 この記事が迷っている方の参考になればうれしいです。 全体を通して感じたこと 1. 参加者の幅が広い 「EM（エンジニアリングマネージャー）のカンファレンスだからマネジメント層ばかりでは？」と思っていましたが、実際はマネージャーという役職ではない方も多く参加されていました。 懇親会では「新卒1年目です！」という方ともお話しできて、良い意味でギャップがありました。 もっと気軽に",
-    "author": "Yuki Maruyama",
-    "tags": [
-      "EM"
-    ],
-    "learningTypes": [
-      "トレンド・調査"
-    ],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "likes": 6
-  },
-  {
-    "id": "9f4d8e234216a0e20507bda3",
-    "title": "プロダクトマネジメント研修を受講して振り返る過去案件の失敗事例",
-    "url": "https://zenn.dev/nttdata_tech/articles/f4a12e031d5d63",
-    "sourceId": "zenn-pdm",
-    "sourceType": "zenn",
-    "publishedAt": "2026-06-08T04:00:06+00:00",
-    "lang": "ja",
-    "tab": "ja",
-    "discoveredAt": "2026-10-24T06:15:11+00:00",
-    "description": "",
-    "author": "Naomi Nomura",
-    "tags": [
-      "PdM"
-    ],
-    "learningTypes": [
-      "実践事例"
-    ],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "likes": 7
-  },
-  {
     "id": "49cdd27fd8dbbd0b77056106",
     "title": "冒険する組織のつくりかた by 安斎 勇樹",
     "url": "https://www.youtube.com/watch?v=64vD8W5mwwI",
@@ -8385,7 +8490,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg",
-    "views": 3530
+    "views": 3534
   },
   {
     "id": "5536684d1446d930455e3ed4",
