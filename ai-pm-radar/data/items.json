@@ -1,5 +1,106 @@
 [
   {
+    "id": "06e88171a314454a3975fdd5",
+    "title": "LayerXが考えるFDE・DSの役割・行動指針とは？「Blueprint」制作の裏側・組織の現在地を紹介／フォワードデプロイドエンジニア／デプロイメントストラテジスト／AI／AIエージェント／転職",
+    "url": "https://www.youtube.com/watch?v=nkXwyy4G2pU",
+    "sourceId": "layerx-youtube",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-10T08:48:40+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "【参加無料】Deployment Strategist（DS）が登壇する12月15日 (火)19:30～開催します！AI活用にとどまらず、AIネイティブに働くDSの仕事とは？ Ai Workforceのデモもご紹介します。 日時：2026年12月15日 (火曜日)⋅19:30～21:00 申込フォーム： https://docs.google.com/forms/d/e/1FAIpQLSe5epLjEG-NF44IGxuFPKzBjnqlgzSKFko18TX-S-MgCGojeg/viewform ▼出演者とのカジュアル面談はこちらから 大治 慶晃（Oji） https://jobs.layerx.co.jp/opendoor/3d6cdd370bae8023b718f633ce8bef1e/?utm_source=youtube&utm_medium=recruiting_youtub",
+    "author": "LayerX 公式",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "実践事例",
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i3.ytimg.com/vi/nkXwyy4G2pU/hqdefault.jpg",
+    "views": 16
+  },
+  {
+    "id": "ced5b3bf4a39860b5b960aef",
+    "title": "総合格闘技としての日報生成タスク: ERB合成データを利用した検証",
+    "url": "https://tech.layerx.co.jp/entry/where-llms-fail-at-daily-reports",
+    "sourceId": "layerx-engineering-blog",
+    "sourceType": "blog",
+    "publishedAt": "2026-12-10T05:46:57+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "Ai Workforce 事業部で、R&D グループのリサーチ・エンジニアをしている平澤（@toshohirasawa）です。 この記事で取り扱う題材は『日報』です。みなさんがよく知る、1 日の終わりにその日の仕事を上司やチームへ伝える、あの短い文書です。私は日報を“報告の総合格闘技”と捉えています。仕事を人に伝えるためのスキルが、数行の中にひと通り入っているからです。 ここでは、架空の会社のデータを使い、その会社のある人物が 1 日に関わった文書を LLM に渡して、その人の日報を書かせました。実在の会社や人のデータは使っていません。やってみると、日報生成は思ったより難しいタスクでした。 そ…",
+    "author": "tosho_layerx",
+    "tags": [],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/fa128ef8b428fbb9d49a75473a037704eb142ad4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fipod_nana%2F20261210%2F20261210143548.png"
+  },
+  {
+    "id": "6900f315e103e333cd6b4ae4",
+    "title": "The Hardest FDE Skill Is Product Sense",
+    "url": "https://www.youtube.com/shorts/wlxIqjlcIBo",
+    "sourceId": "yt-lenny",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-09T17:00:10+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "The hardest part about forward-deployed engineering doesn't have anything to do with engineering | Jack Gaul (Founding Deployed Engineer at Serval)",
+    "author": "Lenny's Podcast",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i4.ytimg.com/vi/wlxIqjlcIBo/hqdefault.jpg",
+    "views": 1421
+  },
+  {
+    "id": "b574e6f619809de9293a6f7c",
+    "title": "システム改修の先にあった、運用を変える難しさ〜Safieストアの顧客情報連携で、確認の進め方を見直した話〜",
+    "url": "https://zenn.dev/safie_inc/articles/03cdeda696fd64",
+    "sourceId": "zenn-pdm",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-09T15:00:07+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "",
+    "author": "nukky",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [
+      "実践事例"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
+  },
+  {
+    "id": "94c128653694baf8bce794bc",
+    "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+    "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+    "sourceId": "lenny",
+    "sourceType": "newsletter",
+    "publishedAt": "2026-12-09T13:02:44+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "Watch now (39 mins) | 🎙️ Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year",
+    "author": "Claire Vo",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null
+  },
+  {
     "id": "aec72927a4c4465a3071bc9f",
     "title": "AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話 - Speee DEVELOPER BLOG",
     "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
@@ -20,7 +121,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 37
+    "bookmarks": 71
   },
   {
     "id": "252c4755659efbb7d077e172",
@@ -41,7 +142,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 4
   },
   {
     "id": "3f5ba59361d208e57a13a84c",
@@ -61,7 +162,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 9
+    "likes": 11
   },
   {
     "id": "f20f51e9a07786c5bc93d69e",
@@ -83,7 +184,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/xFgrh8J7ENM/hqdefault.jpg",
-    "views": 990
+    "views": 1326
   },
   {
     "id": "b6243751188d76fef7f5384f",
@@ -103,7 +204,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8v15OC98Wx4/hqdefault.jpg",
-    "views": 599
+    "views": 651
   },
   {
     "id": "f08852a8d451c8100b819f86",
@@ -123,7 +224,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 52
+    "bookmarks": 54
   },
   {
     "id": "1009ffa6da5ca7da26f052cc",
@@ -143,7 +244,27 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 9
+    "likes": 25
+  },
+  {
+    "id": "5769a123192d540e38fe323e",
+    "title": "仕事量ではなく、影響で評価できるエンジニアリングマネージャーでありたい",
+    "url": "https://qiita.com/shun-pyon/items/343ef791fb82f1233166",
+    "sourceId": "qiita-em",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-08T01:21:10+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "この記事は カオナビ Advent Calendar 2026 https://qiita.com/advent calendar/2026/kaonavi 10日目です。 1. チームで決められることが増えた カオナビでエンジニアリングマネージャー（EM）をしている吉田です。 最近、チームが良くなっているな、と感じます。 エンジニアが、自分たちの担当する機能を隅々まで見ています。今、誰がどこで困っているのか。プロダクトのどこに問題があるのか。何を開発するかを決めるところから、チームで考える場面が増えました。そうやって進めた仕事に、ビジネス側から感謝の声が届くこともあります。 EMとして、これは素直にうれしいです。 私がその場にいなくても、チームで問題を見つけて、考えて、決められる。 一方で、一人ひとりの仕事を評価する立場に戻ると、悔しさもあります。 チームが良くなっている手応えはある。で",
+    "author": "shun-pyon",
+    "tags": [
+      "EM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 4
   },
   {
     "id": "f0c9fd54d126f270e0c0bb33",
@@ -164,7 +285,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 7
+    "likes": 8
   },
   {
     "id": "983139f59dab6f54d038d576",
@@ -187,7 +308,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 108
+    "bookmarks": 116
   },
   {
     "id": "94947f1fe89d2b69fdae6488",
@@ -207,7 +328,27 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 199
+    "bookmarks": 205
+  },
+  {
+    "id": "8a691dc0692ee61ab7f0501d",
+    "title": "サポートデスク、QA、PdM。3つの職種を経て行き着いた「サポートを困らせない」という価値観",
+    "url": "https://qiita.com/eyamay/items/b853051de7bbe910024e",
+    "sourceId": "qiita-pdm",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-07T23:36:09+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "この記事は 株式会社カオナビ PdM Advent Calendar 2026 https://qiita.com/advent calendar/2026/kaonavi_pdm の10日目です。 はじめに こんにちは。株式会社カオナビでPdMをしている山口です。 入社して10年目になりました。 サポートデスク、QA、PdM（当時の呼び名はディレクター）と、社内で3つの職種を経験してきました。 この記事では、これまでの歩みと、職種が変わっても変わらずに大事にしていることを書いてみます。 これまでの歩み サポートデスク（2017年4月〜2018年10月） お客様からのメールでのご質問や、お電話での操作説明を担当していました。 当時はまだQA組織がなかったため、リリース前にお客様の使い方に沿って最終チェックをするのもサポートデスクの役割でした。 ご要望をいただくことも、厳しいご指摘をいただく",
+    "author": "eyamay",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
   },
   {
     "id": "f0f5dd9980aecece95e479b1",
@@ -308,7 +449,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 15
+    "likes": 18
   },
   {
     "id": "bfdc0a2a937b95bd4759e1b7",
@@ -328,7 +469,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 32
+    "bookmarks": 35
   },
   {
     "id": "a94635dc64f8a09bcb8e200e",
@@ -393,7 +534,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 8
+    "likes": 9
   },
   {
     "id": "891b2225db789102c30b3ce1",
@@ -413,7 +554,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 9
+    "likes": 10
   },
   {
     "id": "3034aabc1dc32588fe89e4b6",
@@ -433,7 +574,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/Y-Gr-wmp9G4/hqdefault.jpg",
-    "views": 1749
+    "views": 1864
   },
   {
     "id": "93408fcc2603855bcb54cdef",
@@ -455,7 +596,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
-    "views": 4494
+    "views": 4645
   },
   {
     "id": "8a304f157dd9ee615e8a92d3",
@@ -475,7 +616,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/NCLFx6cEHbI/hqdefault.jpg",
-    "views": 2178
+    "views": 2232
   },
   {
     "id": "5551197f7ef1471619cf16a6",
@@ -620,7 +761,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 143
+    "bookmarks": 145
   },
   {
     "id": "67e090a65458a2cfecc032c2",
@@ -681,7 +822,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
-    "views": 156768
+    "views": 159504
   },
   {
     "id": "3bd2f12227b5250caeccb7a8",
@@ -702,7 +843,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 3
+    "likes": 4
   },
   {
     "id": "7b5f30f96b1b12ffd5c452a3",
@@ -827,7 +968,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 42
+    "bookmarks": 43
   },
   {
     "id": "8d0200447b8151729a21c35a",
@@ -884,7 +1025,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/teNenCF-q_E/hqdefault.jpg",
-    "views": 4724
+    "views": 4766
   },
   {
     "id": "9d7ef69bb4d2c36f7ca7e7fe",
@@ -904,7 +1045,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 4
   },
   {
     "id": "70554687051a1c6607a82d6f",
@@ -969,7 +1110,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/YaYiETcQ8KE/hqdefault.jpg",
-    "views": 51735
+    "views": 60468
   },
   {
     "id": "f381c03582ef9dc659d026ba",
@@ -989,7 +1130,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QT_0SA-8EtQ/hqdefault.jpg",
-    "views": 3519
+    "views": 3545
   },
   {
     "id": "94e0a3e76260a051ae790c8d",
@@ -1112,7 +1253,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 18
+    "bookmarks": 19
   },
   {
     "id": "8d3dda7e85a2a59ebdbed6e3",
@@ -1264,7 +1405,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/VsfzasDVzgQ/hqdefault.jpg",
-    "views": 3591
+    "views": 3617
   },
   {
     "id": "b1be13ff04af076252043bb7",
@@ -1284,7 +1425,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/WA7NMwz0n8Y/hqdefault.jpg",
-    "views": 1346
+    "views": 1356
   },
   {
     "id": "ec2e29cfd810bee75834c71e",
@@ -1307,7 +1448,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/Xg4ZULfkoX4/hqdefault.jpg",
-    "views": 5408
+    "views": 5463
   },
   {
     "id": "293a4f249dc5ce47284a21c4",
@@ -1406,7 +1547,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/H1gRkTkEo7I/hqdefault.jpg",
-    "views": 3450
+    "views": 3473
   },
   {
     "id": "272a52f90faae6949345f007",
@@ -1470,7 +1611,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
-    "views": 316496
+    "views": 322649
   },
   {
     "id": "009f6ae1480ffed7f3751baf",
@@ -1532,7 +1673,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QEFzvo0bLdY/hqdefault.jpg",
-    "views": 1775
+    "views": 1789
   },
   {
     "id": "e01b4332acd5f67ee8c7965b",
@@ -1552,7 +1693,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/2RI4s4F9slY/hqdefault.jpg",
-    "views": 252
+    "views": 256
   },
   {
     "id": "b4756f5935225ff20a37c223",
@@ -1656,6 +1797,26 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://substack-post-media.s3.amazonaws.com/public/images/66cd9f6b-857f-4ebd-b97e-c13ceb324984_1456x1048.png"
+  },
+  {
+    "id": "869aaab4597ab8de9de13e56",
+    "title": "事業戦略・仮説検証・技術的負債返済を統合する開発プロセスを設計するための「ABCDEモデル」",
+    "url": "https://zenn.dev/2_daiki_ando/articles/6795eaa812a18c",
+    "sourceId": "zenn-pdm",
+    "sourceType": "zenn",
+    "publishedAt": "2026-11-23T14:54:51+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": "",
+    "author": "Ando",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
   },
   {
     "id": "59b6e6d32da86ab5a7c50c90",
@@ -1806,6 +1967,27 @@
     "views": 1954
   },
   {
+    "id": "0a20285c35251752836135cb",
+    "title": "テストする人から、何を作るか決める人へ — QA出身FOのAI活用",
+    "url": "https://qiita.com/YutaKimura-wise-vine/items/51c3640ea6b434b70d54",
+    "sourceId": "qiita-productmanagement",
+    "sourceType": "qiita",
+    "publishedAt": "2026-11-20T07:50:23+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-10T09:23:27+00:00",
+    "description": ":::note info この記事は WiseVine Advent Calendar 2026 https://qiita.com/advent calendar/2026/wisevine の 9日目の記事です。 ::: はじめに こんにちは。WiseVine で、自治体向けの予算編成システム「Build & Scrap」を作っているチームの木村です。3年ほどQAエンジニアとして働いてきました。 2026年10月から、QAと並行して FO（Function Owner） という役割も担当することになりました。FOは、ざっくり言うと「何を作るか」を決める人です。自治体から届いた要望を読み解いて、「誰が、どんな業務で、何に困っているのか」を掘り下げ、どこまで作れば完了とするかを決め、どれから作るか順番を付けます。 QAは、できあがったものが決めたとおりに動いているかを確かめる仕事です。FO",
+    "author": "YutaKimura-wise-vine",
+    "tags": [
+      "AI活用",
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
+  },
+  {
     "id": "1aeb3ae618ada6ac277cc2f9",
     "title": "内製 Background Agent \"haro\" を \"haro\" の中で開発しターミナルを捨てる",
     "url": "https://tech.layerx.co.jp/entry/haro-in-haro",
@@ -1864,7 +2046,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/N-Xy9D9pB3c/hqdefault.jpg",
-    "views": 4860
+    "views": 4887
   },
   {
     "id": "1fb213aeb79ce6c833f953ca",
@@ -1886,7 +2068,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg",
-    "views": 6006
+    "views": 6009
   },
   {
     "id": "ec680f0cd74cd47643ac8b8a",
@@ -2064,7 +2246,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/LHPeLLjDHIQ/hqdefault.jpg",
-    "views": 7233
+    "views": 7253
   },
   {
     "id": "7ff7e722ee8d869313c9ea62",
@@ -2086,7 +2268,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/N25YtRKHf_A/hqdefault.jpg",
-    "views": 169
+    "views": 171
   },
   {
     "id": "7b156983757088ce739d178e",
@@ -2297,7 +2479,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9iRM_Uu8Ir4/hqdefault.jpg",
-    "views": 123084
+    "views": 134599
   },
   {
     "id": "cdbbe1c185b53117107c3079",
@@ -2358,7 +2540,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/nw5w4AnPBzg/hqdefault.jpg",
-    "views": 257
+    "views": 258
   },
   {
     "id": "6130b9bcccafd5e9d26f417f",
@@ -2438,7 +2620,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/XVGqcrmj-q0/hqdefault.jpg",
-    "views": 501
+    "views": 505
   },
   {
     "id": "1861a933cb70cdcb24c87721",
@@ -2837,7 +3019,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/z4Phtix6t5I/hqdefault.jpg",
-    "views": 277
+    "views": 280
   },
   {
     "id": "616b4ca6ce66cc7a11ec3fcd",
@@ -8819,7 +9001,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg",
-    "views": 3544
+    "views": 3555
   },
   {
     "id": "5536684d1446d930455e3ed4",
@@ -8880,7 +9062,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/78Nch4qD-Q0/hqdefault.jpg",
-    "views": 787
+    "views": 788
   },
   {
     "id": "7b73a91721685e5431f5d13c",
