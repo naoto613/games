@@ -19,7 +19,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8dj2yt1O2hg/hqdefault.jpg",
-    "views": 5551
+    "views": 10969
   },
   {
     "id": "2402e2a7abdffa03fa23f1ed",
@@ -60,7 +60,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/sKa9DMZzsj8/hqdefault.jpg",
-    "views": 215
+    "views": 225
   },
   {
     "id": "06e88171a314454a3975fdd5",
@@ -83,7 +83,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/nkXwyy4G2pU/hqdefault.jpg",
-    "views": 6442
+    "views": 23632
   },
   {
     "id": "ced5b3bf4a39860b5b960aef",
@@ -100,7 +100,8 @@
     "tags": [],
     "learningTypes": [],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/fa128ef8b428fbb9d49a75473a037704eb142ad4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fipod_nana%2F20261210%2F20261210143548.png"
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/fa128ef8b428fbb9d49a75473a037704eb142ad4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fipod_nana%2F20261210%2F20261210143548.png",
+    "bookmarks": 3
   },
   {
     "id": "6900f315e103e333cd6b4ae4",
@@ -120,7 +121,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wlxIqjlcIBo/hqdefault.jpg",
-    "views": 2405
+    "views": 2604
   },
   {
     "id": "b574e6f619809de9293a6f7c",
@@ -184,7 +185,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 74
+    "bookmarks": 75
   },
   {
     "id": "252c4755659efbb7d077e172",
@@ -225,7 +226,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 11
+    "likes": 13
   },
   {
     "id": "f20f51e9a07786c5bc93d69e",
@@ -247,7 +248,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/xFgrh8J7ENM/hqdefault.jpg",
-    "views": 1547
+    "views": 1598
   },
   {
     "id": "b6243751188d76fef7f5384f",
@@ -267,7 +268,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8v15OC98Wx4/hqdefault.jpg",
-    "views": 670
+    "views": 674
   },
   {
     "id": "f08852a8d451c8100b819f86",
@@ -287,7 +288,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 55
+    "bookmarks": 54
   },
   {
     "id": "1009ffa6da5ca7da26f052cc",
@@ -371,7 +372,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 119
+    "bookmarks": 120
   },
   {
     "id": "94947f1fe89d2b69fdae6488",
@@ -391,7 +392,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 209
+    "bookmarks": 210
   },
   {
     "id": "8a691dc0692ee61ab7f0501d",
@@ -512,7 +513,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 18
+    "likes": 19
   },
   {
     "id": "bfdc0a2a937b95bd4759e1b7",
@@ -580,6 +581,27 @@
     "likes": 10
   },
   {
+    "id": "01aea0618f50ce24ad541134",
+    "title": "非エンジニアPdMの生存戦略：Claude Codeを相棒に、仕様把握・モック作成・ゴール策定に挑んでみた話",
+    "url": "https://qiita.com/nishiyama_sapeet/items/947721364c95d4951290",
+    "sourceId": "qiita-pdm",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-06T02:02:42+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-13T09:03:36+00:00",
+    "description": "1. はじめに はじめまして。今年の1月に株式会社Sapeetに入社し、プロダクトマネージャー（PdM）を担当している西山です。 私のこれまでのキャリアは、Web制作会社でのディレクターを15年、その後、薬局向けの業務管理システムを提供する事業会社で開発PMを3年経験してきました。つまり、 「決まった要件をどう形にするか（How）」「スケジュール通りにどう進行するか（When）」 というプロジェクトマネジメントの領域に重きをおいたキャリアとなっていました。 しかし、Sapeetへの入社を機に、人生で初めて「PdM」というロールに挑戦することになり、入社直後は正直なところ 「右も左もわからない状態」 に陥りました。 これまで培ってきたスキルが活きる「受託案件のプロジェクトマネジメントや開発の進行管理」が業務の約7割を占める中、残りの時間で「PdMとしてプロダクトの価値をどう定義すべきか？」「",
+    "author": "nishiyama_sapeet",
+    "tags": [
+      "AI活用",
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 4
+  },
+  {
     "id": "2ee1b9615a49d091674e949e",
     "title": "権限委譲を構造化する：次のEMを育てるための戦略",
     "url": "https://zenn.dev/team_soda/articles/1bfd0d9840887d",
@@ -637,7 +659,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/Y-Gr-wmp9G4/hqdefault.jpg",
-    "views": 1952
+    "views": 1982
   },
   {
     "id": "93408fcc2603855bcb54cdef",
@@ -659,7 +681,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
-    "views": 4985
+    "views": 5061
   },
   {
     "id": "8a304f157dd9ee615e8a92d3",
@@ -679,7 +701,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/NCLFx6cEHbI/hqdefault.jpg",
-    "views": 2284
+    "views": 2300
   },
   {
     "id": "5551197f7ef1471619cf16a6",
@@ -824,7 +846,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 145
+    "bookmarks": 146
   },
   {
     "id": "67e090a65458a2cfecc032c2",
@@ -844,7 +866,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 17
+    "likes": 18
   },
   {
     "id": "896c9d39300eb3794b7791a5",
@@ -885,7 +907,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
-    "views": 164326
+    "views": 165047
   },
   {
     "id": "3bd2f12227b5250caeccb7a8",
@@ -949,7 +971,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 6
+    "likes": 7
   },
   {
     "id": "3a57d2d931d00032aadc847a",
@@ -1088,7 +1110,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/teNenCF-q_E/hqdefault.jpg",
-    "views": 4832
+    "views": 4861
   },
   {
     "id": "9d7ef69bb4d2c36f7ca7e7fe",
@@ -1173,7 +1195,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/YaYiETcQ8KE/hqdefault.jpg",
-    "views": 73450
+    "views": 79064
   },
   {
     "id": "f381c03582ef9dc659d026ba",
@@ -1193,7 +1215,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QT_0SA-8EtQ/hqdefault.jpg",
-    "views": 3571
+    "views": 3587
   },
   {
     "id": "94e0a3e76260a051ae790c8d",
@@ -1277,7 +1299,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 8
+    "likes": 9
   },
   {
     "id": "84fdaa7ff5403b1960b9a85b",
@@ -1468,7 +1490,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/VsfzasDVzgQ/hqdefault.jpg",
-    "views": 3651
+    "views": 3658
   },
   {
     "id": "b1be13ff04af076252043bb7",
@@ -1488,7 +1510,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/WA7NMwz0n8Y/hqdefault.jpg",
-    "views": 1360
+    "views": 1364
   },
   {
     "id": "ec2e29cfd810bee75834c71e",
@@ -1511,7 +1533,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/Xg4ZULfkoX4/hqdefault.jpg",
-    "views": 5519
+    "views": 5541
   },
   {
     "id": "293a4f249dc5ce47284a21c4",
@@ -1610,7 +1632,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/H1gRkTkEo7I/hqdefault.jpg",
-    "views": 3490
+    "views": 3494
   },
   {
     "id": "f51cfa17f875f1faa83085a6",
@@ -1654,7 +1676,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 203
+    "bookmarks": 204
   },
   {
     "id": "cbbac7c3e4543d8e26ad6f38",
@@ -1695,7 +1717,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
-    "views": 330516
+    "views": 333554
   },
   {
     "id": "009f6ae1480ffed7f3751baf",
@@ -1757,7 +1779,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QEFzvo0bLdY/hqdefault.jpg",
-    "views": 1820
+    "views": 1831
   },
   {
     "id": "e01b4332acd5f67ee8c7965b",
@@ -1777,7 +1799,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/2RI4s4F9slY/hqdefault.jpg",
-    "views": 257
+    "views": 258
   },
   {
     "id": "b4756f5935225ff20a37c223",
@@ -2130,7 +2152,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/N-Xy9D9pB3c/hqdefault.jpg",
-    "views": 4916
+    "views": 4925
   },
   {
     "id": "1fb213aeb79ce6c833f953ca",
@@ -2152,7 +2174,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/6ZtSLtqdBlQ/hqdefault.jpg",
-    "views": 6027
+    "views": 6039
   },
   {
     "id": "ec680f0cd74cd47643ac8b8a",
@@ -2330,7 +2352,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/LHPeLLjDHIQ/hqdefault.jpg",
-    "views": 7300
+    "views": 7315
   },
   {
     "id": "7ff7e722ee8d869313c9ea62",
@@ -2563,7 +2585,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9iRM_Uu8Ir4/hqdefault.jpg",
-    "views": 153783
+    "views": 162150
   },
   {
     "id": "cdbbe1c185b53117107c3079",
@@ -2704,7 +2726,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/XVGqcrmj-q0/hqdefault.jpg",
-    "views": 509
+    "views": 512
   },
   {
     "id": "1861a933cb70cdcb24c87721",
@@ -9022,29 +9044,6 @@
     "bookmarks": 9
   },
   {
-    "id": "7f00fc862009f668c18027a0",
-    "title": "PdMがフレームワークを使うときの注意点",
-    "url": "https://qiita.com/yoshimi-yzrh/items/0bccb60ebc165199dc19",
-    "sourceId": "qiita-pdm",
-    "sourceType": "qiita",
-    "publishedAt": "2026-06-15T02:29:04+00:00",
-    "lang": "ja",
-    "tab": "ja",
-    "discoveredAt": "2026-10-24T02:33:38+00:00",
-    "description": "PdMの意思決定では、さまざまなフレームワークを使います。 要望の性質を分類する狩野モデル、施策を数値で比べるRICE。 どちらも複雑な判断を扱いやすくしてくれますが、便利な道具ほど、その前提や構造を見落としたまま使うと、結論の見え方が変わってしまいます。 この記事では、狩野モデルとRICEを例に、フレームワークを使うときに気をつけたいポイントと、数字の先にある意思決定をどう扱うかについて書いてみます。 シーン1：候補の性質を見極める — 狩野モデル 優先順位づけの場には、ユーザー要望、既存機能の改善、運用課題、技術的負債、競合との差分など、さまざまな候補が集まります。 ただし、すべての候補をそのまま同じ点数表に載せても、比較できる状態にはなっていません。まずは、それがユーザー体験の中でどんな役割を持つのか、現在のロードマップや戦略に照らして、いま議論すべきものなのかを整理する必要がありま",
-    "author": "ヨシミ",
-    "tags": [
-      "PdM"
-    ],
-    "learningTypes": [
-      "実践事例",
-      "考え方・フレームワーク"
-    ],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "likes": 17
-  },
-  {
     "id": "49cdd27fd8dbbd0b77056106",
     "title": "冒険する組織のつくりかた by 安斎 勇樹",
     "url": "https://www.youtube.com/watch?v=64vD8W5mwwI",
@@ -9062,7 +9061,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg",
-    "views": 3561
+    "views": 3564
   },
   {
     "id": "5536684d1446d930455e3ed4",
