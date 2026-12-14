@@ -1,5 +1,176 @@
 [
   {
+    "id": "0ff5f0dc80a850153d80883b",
+    "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
+    "url": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+    "sourceId": "hatena-em",
+    "sourceType": "bookmark",
+    "publishedAt": "2026-12-14T04:33:33+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "本記事は READYFOR 株式会社の READYFOR Advent Calendar 2026 の 14 日目の記事です。 はじめに READYFOR 株式会社でプリンシパルエンジニア、テックリード、エンジニアリングマネージャーをしている @yuji_developer です。 今年の 7 月にプロダクト＆エンジニアリング部で「READYFOR プロダクトエンジニア指針（2026...",
+    "author": null,
+    "tags": [
+      "AI活用",
+      "EM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "bookmarks": 14
+  },
+  {
+    "id": "b0e701c15ac5f48234d70023",
+    "title": "AI時代におけるPdMのドキュメンテーション技術",
+    "url": "https://zenn.dev/softbank/articles/9539c0551f4179",
+    "sourceId": "zenn-pdm",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-14T02:16:58+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "",
+    "author": "中村友哉",
+    "tags": [
+      "AI活用",
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 4
+  },
+  {
+    "id": "05f6d199bb86235e4ef0ad7d",
+    "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+    "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+    "sourceId": "zenn-pdm",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-14T02:16:39+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "",
+    "author": "中村友哉",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 8
+  },
+  {
+    "id": "705ac83bc8f0db37b83cef3d",
+    "title": "情シスが入社者の業務アカウント発行などの受入業務アプリを内製した話",
+    "url": "https://tech.layerx.co.jp/entry/2026/12/14/095401",
+    "sourceId": "layerx-engineering-blog",
+    "sourceType": "blog",
+    "publishedAt": "2026-12-14T00:54:01+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "こんにちは。LayerX コーポレートエンジニアリング室IT基盤グループで情シスをしているしもしゃん（@shimosyan）です。 ということで、情シスSlack #1 Advent Calendar 2026 14日目の記事です。 IT 基盤グループではいわゆる情シスとして SaaS を含めた社内システムの運用や PC といったファシリティの管理、入退社に伴う業務アカウントの管理運用を実施しています。 私は主に業務効率化を目標に、マニュアル策定による標準化や新しい仕組みを取り入れた効率化・自動化に取り組んでいます。 はじめに 今回は私が取り組んでいる業務効率化の中から入社対応の話をします。 …",
+    "author": "shimosyan",
+    "tags": [],
+    "learningTypes": [
+      "実践事例"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/a420c4bd09f5df8da2ae7cf16af67df91f297b15/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fshimosyan%2F20261214%2F20261214095230.png"
+  },
+  {
+    "id": "68cb3c751231f93374897992",
+    "title": "エンジニアリングマネージャー（EM）を務めて1年。実践を通じて学んだ7つの考え方。",
+    "url": "https://qiita.com/kkimakk/items/b675aea50b6c80f6a076",
+    "sourceId": "qiita-em",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-13T23:53:54+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "はじめに エンジニアリングマネージャー（EM）を務めるようになって、約1年が経ちました。 今年（2026年）の1月にEMを引き受けることになり、最初は戸惑いもありましたが、やるからには...とこれまでの経験を振り返り、自分がどのようなマネージャーでありたいかを考えることから始めました。 これまで見聞きしてきたマネージャーの中には、尊敬できる方もいれば「こうはなりたくない」と思うような方も中にはいました。（メンバーが不満を抱えていても、本音で話せないような関係をつくってしまうことには危機感がありました。） そうした中で、マネジメントを担う上での大前提として考えたことは一つ 相手に敬意を持ち、真剣に向き合うこと 本記事では、書籍から得た知識やこの1年間の経験をもとに、メンバーの成長支援に関する学びや、実際に感じた難しさをご紹介します。 1. 成長には「経験の幅」と「自律性」の二つの軸がある メ",
+    "author": "kkimakk",
+    "tags": [
+      "EM"
+    ],
+    "learningTypes": [
+      "実践事例",
+      "考え方・フレームワーク"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 2
+  },
+  {
+    "id": "3eaf3b4642e184bd201e673c",
+    "title": "Why GitHub Copilot had no response to Claude Code",
+    "url": "https://www.youtube.com/shorts/EUEYiNAKgDU",
+    "sourceId": "yt-pragmatic",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-13T15:30:22+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "with Satya Nadella - CEO, Microsoft See the full episode on The Pragmatic Engineer Podcast",
+    "author": "The Pragmatic Engineer",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i2.ytimg.com/vi/EUEYiNAKgDU/hqdefault.jpg",
+    "views": 3578
+  },
+  {
+    "id": "38e0dd9c82311e4662cb4680",
+    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+    "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+    "sourceId": "lenny",
+    "sourceType": "newsletter",
+    "publishedAt": "2026-12-13T13:31:59+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
+    "author": "Lenny Rachitsky",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null
+  },
+  {
+    "id": "4250e83d82d58f0bf51a4c2b",
+    "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+    "url": "https://www.youtube.com/watch?v=asPA1ke_c8c",
+    "sourceId": "yt-lenny",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-13T13:30:32+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-14T09:27:29+00:00",
+    "description": "Jeff Patton is the author of User Story Mapping, one of the most influential books in product management. Jeff has been coaching product teams for over 20 years, from the earliest days of Agile, and, unlike most guests, has worked with teams across industries, from insurance companies to SMB software firms. Instead of what’s changing, this conversation is about what isn’t. Jeff makes the case that",
+    "author": "Lenny's Podcast",
+    "tags": [
+      "AI活用",
+      "PdM"
+    ],
+    "learningTypes": [
+      "考え方・フレームワーク",
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i2.ytimg.com/vi/asPA1ke_c8c/hqdefault.jpg",
+    "views": 27905
+  },
+  {
     "id": "87728143e14c1c3a967047f2",
     "title": "Anthropic got rid of coding interviews",
     "url": "https://www.youtube.com/shorts/8dj2yt1O2hg",
@@ -19,7 +190,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8dj2yt1O2hg/hqdefault.jpg",
-    "views": 10969
+    "views": 16983
   },
   {
     "id": "2402e2a7abdffa03fa23f1ed",
@@ -60,7 +231,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/sKa9DMZzsj8/hqdefault.jpg",
-    "views": 225
+    "views": 227
   },
   {
     "id": "06e88171a314454a3975fdd5",
@@ -83,7 +254,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/nkXwyy4G2pU/hqdefault.jpg",
-    "views": 23632
+    "views": 33534
   },
   {
     "id": "ced5b3bf4a39860b5b960aef",
@@ -101,7 +272,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/fa128ef8b428fbb9d49a75473a037704eb142ad4/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fipod_nana%2F20261210%2F20261210143548.png",
-    "bookmarks": 3
+    "bookmarks": 4
   },
   {
     "id": "6900f315e103e333cd6b4ae4",
@@ -121,7 +292,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wlxIqjlcIBo/hqdefault.jpg",
-    "views": 2604
+    "views": 2737
   },
   {
     "id": "b574e6f619809de9293a6f7c",
@@ -206,7 +377,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 4
+    "likes": 5
   },
   {
     "id": "3f5ba59361d208e57a13a84c",
@@ -248,7 +419,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/xFgrh8J7ENM/hqdefault.jpg",
-    "views": 1598
+    "views": 1655
   },
   {
     "id": "b6243751188d76fef7f5384f",
@@ -268,7 +439,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8v15OC98Wx4/hqdefault.jpg",
-    "views": 674
+    "views": 683
   },
   {
     "id": "f08852a8d451c8100b819f86",
@@ -412,7 +583,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 11
+    "likes": 12
   },
   {
     "id": "f0f5dd9980aecece95e479b1",
@@ -513,7 +684,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 19
+    "likes": 20
   },
   {
     "id": "bfdc0a2a937b95bd4759e1b7",
@@ -599,7 +770,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 4
+    "likes": 24
   },
   {
     "id": "2ee1b9615a49d091674e949e",
@@ -659,7 +830,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/Y-Gr-wmp9G4/hqdefault.jpg",
-    "views": 1982
+    "views": 3284
   },
   {
     "id": "93408fcc2603855bcb54cdef",
@@ -681,7 +852,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
-    "views": 5061
+    "views": 5152
   },
   {
     "id": "8a304f157dd9ee615e8a92d3",
@@ -701,7 +872,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/NCLFx6cEHbI/hqdefault.jpg",
-    "views": 2300
+    "views": 2309
   },
   {
     "id": "5551197f7ef1471619cf16a6",
@@ -907,7 +1078,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
-    "views": 165047
+    "views": 165750
   },
   {
     "id": "3bd2f12227b5250caeccb7a8",
@@ -971,7 +1142,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 7
+    "likes": 8
   },
   {
     "id": "3a57d2d931d00032aadc847a",
@@ -1110,7 +1281,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/teNenCF-q_E/hqdefault.jpg",
-    "views": 4861
+    "views": 4954
   },
   {
     "id": "9d7ef69bb4d2c36f7ca7e7fe",
@@ -1195,7 +1366,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/YaYiETcQ8KE/hqdefault.jpg",
-    "views": 79064
+    "views": 84471
   },
   {
     "id": "f381c03582ef9dc659d026ba",
@@ -1215,7 +1386,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QT_0SA-8EtQ/hqdefault.jpg",
-    "views": 3587
+    "views": 3611
   },
   {
     "id": "94e0a3e76260a051ae790c8d",
@@ -1256,7 +1427,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 19
+    "likes": 20
   },
   {
     "id": "f9ea762ec3f129bf3e87f5c5",
@@ -1490,7 +1661,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/VsfzasDVzgQ/hqdefault.jpg",
-    "views": 3658
+    "views": 3667
   },
   {
     "id": "b1be13ff04af076252043bb7",
@@ -1510,7 +1681,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/WA7NMwz0n8Y/hqdefault.jpg",
-    "views": 1364
+    "views": 1365
   },
   {
     "id": "ec2e29cfd810bee75834c71e",
@@ -1533,7 +1704,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/Xg4ZULfkoX4/hqdefault.jpg",
-    "views": 5541
+    "views": 5564
   },
   {
     "id": "293a4f249dc5ce47284a21c4",
@@ -1632,7 +1803,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/H1gRkTkEo7I/hqdefault.jpg",
-    "views": 3494
+    "views": 3501
   },
   {
     "id": "f51cfa17f875f1faa83085a6",
@@ -1653,7 +1824,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 3
   },
   {
     "id": "272a52f90faae6949345f007",
@@ -1717,7 +1888,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
-    "views": 333554
+    "views": 337542
   },
   {
     "id": "009f6ae1480ffed7f3751baf",
@@ -1779,7 +1950,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/QEFzvo0bLdY/hqdefault.jpg",
-    "views": 1831
+    "views": 1836
   },
   {
     "id": "e01b4332acd5f67ee8c7965b",
@@ -2152,7 +2323,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/N-Xy9D9pB3c/hqdefault.jpg",
-    "views": 4925
+    "views": 4944
   },
   {
     "id": "1fb213aeb79ce6c833f953ca",
@@ -2352,7 +2523,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/LHPeLLjDHIQ/hqdefault.jpg",
-    "views": 7315
+    "views": 7339
   },
   {
     "id": "7ff7e722ee8d869313c9ea62",
@@ -2585,7 +2756,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9iRM_Uu8Ir4/hqdefault.jpg",
-    "views": 162150
+    "views": 170302
   },
   {
     "id": "cdbbe1c185b53117107c3079",
@@ -2726,7 +2897,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/XVGqcrmj-q0/hqdefault.jpg",
-    "views": 512
+    "views": 516
   },
   {
     "id": "1861a933cb70cdcb24c87721",
@@ -9022,28 +9193,6 @@
     "bookmarks": 119
   },
   {
-    "id": "e17a5cc1320e99671b6aa022",
-    "title": "Revised rules of engineering leadership.",
-    "url": "https://lethain.com/revised-rules-of-engineering-leadership",
-    "sourceId": "lethain",
-    "sourceType": "newsletter",
-    "publishedAt": "2026-06-15T13:00:00+00:00",
-    "lang": "en",
-    "tab": "en",
-    "discoveredAt": "2026-10-20T22:43:29+00:00",
-    "description": "From early 2014 through late 2020, I was working in hypergrowth environments, which are challenging, but also educational. The most valuable feature of hypergrowth is that your mistakes reveal themselves next month rather than next year, because things go wrong very loudly when you’re moving fast. I’ve been thinking a lot about hypergrowth recently, because Imprint’s business is growing quickly an",
-    "author": null,
-    "tags": [
-      "EM"
-    ],
-    "learningTypes": [
-      "実践事例"
-    ],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "bookmarks": 9
-  },
-  {
     "id": "49cdd27fd8dbbd0b77056106",
     "title": "冒険する組織のつくりかた by 安斎 勇樹",
     "url": "https://www.youtube.com/watch?v=64vD8W5mwwI",
@@ -9061,7 +9210,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg",
-    "views": 3564
+    "views": 3569
   },
   {
     "id": "5536684d1446d930455e3ed4",
@@ -9082,7 +9231,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/dgVrvWVmusk/hqdefault.jpg",
-    "views": 903
+    "views": 904
   },
   {
     "id": "359d61587ce09cc7e0fe19ca",
@@ -9122,7 +9271,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/78Nch4qD-Q0/hqdefault.jpg",
-    "views": 792
+    "views": 793
   },
   {
     "id": "7b73a91721685e5431f5d13c",
