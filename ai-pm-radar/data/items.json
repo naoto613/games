@@ -1,5 +1,228 @@
 [
   {
+    "id": "678ebc2ed367857cbf7aa98c",
+    "title": "AI時代における人間の矜持 〜俺の経験が唐揚げにマヨネーズをかけさせる〜",
+    "url": "https://zenn.dev/counterworks/articles/52f73f6f45688e",
+    "sourceId": "zenn-pdm",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-22T02:00:05+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "",
+    "author": "Junki Terayama",
+    "tags": [
+      "AI活用",
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
+  },
+  {
+    "id": "6c6c35da222c52f527b86945",
+    "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+    "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+    "sourceId": "lenny",
+    "sourceType": "newsletter",
+    "publishedAt": "2026-12-21T21:09:52+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+    "author": "Lenny Rachitsky",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://substack-post-media.s3.amazonaws.com/public/images/f326a792-10b4-4973-a127-eefad1d01549_1456x1048.png"
+  },
+  {
+    "id": "383109b71e3ef879e99c7f50",
+    "title": "Why attackers want to steal AI keys",
+    "url": "https://www.youtube.com/shorts/5Jw0WFsRhqg",
+    "sourceId": "yt-pragmatic",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-21T17:56:07+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "with Jake Cooper, Founder and CEO, Railway See the full episode on The Pragmatic Engineer Podcast",
+    "author": "The Pragmatic Engineer",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i2.ytimg.com/vi/5Jw0WFsRhqg/hqdefault.jpg",
+    "views": 1310
+  },
+  {
+    "id": "0d07cbe70874f73cfbaa7278",
+    "title": "【申し込み受付中！】AI時代、学生起業家はどう勝つ？LayerX福島・中村が語る事業と組織づくり #LayerX #学生 #起業家 #ビジネス #起業 #キャリア #イベント",
+    "url": "https://www.youtube.com/shorts/LGdhIficz0s",
+    "sourceId": "layerx-youtube",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-21T07:02:07+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "「今、もう一度学生起業するなら、どんな事業を選び、どう勝つのか？」 LayerX代表取締役CEOの福島良典と、Ai Workforce事業CEOの中村龍矢が登壇する「学生起業家Night」を開催します！ 事業の選び方から、限られた経営資源での事業の伸ばし方、少人数で大きな事業をつくるAIネイティブな組織のあり方まで、パネルディスカッションで語ります。 📅 開催日：2027年1月12日（火） 📍 会場：LayerX 東銀座オフィス ▼ イベント詳細・お申し込みはこちら https://layerx.connpass.com/event/415951/",
+    "author": "LayerX 公式",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i1.ytimg.com/vi/LGdhIficz0s/hqdefault.jpg",
+    "views": 75
+  },
+  {
+    "id": "d462c1743f9b937e84ce3ceb",
+    "title": "作る前に決める ── 完了条件と画面案をプロダクト企画の立場から",
+    "url": "https://qiita.com/o_mari/items/01271d04321d533fcd57",
+    "sourceId": "qiita-productmanagement",
+    "sourceType": "qiita",
+    "publishedAt": "2026-12-21T04:25:56+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "はじめに この記事はSENSYN ROBOTICS Advent Calendar 2026の22日目の記事です。 SENSYN ROBOTICS（センシンロボティクス）の@o\\_mariです。このAdvent Calendarで連載として紹介しているAIファーストのプロジェクトで、企画としてプロダクトオーナー（PO）代理を担当しています。 前職では金融系のシステムエンジニアとして、汎用機でのシステム開発からリーダー、プロジェクトマネージャーまで経験しました。ただ、AIをフル活用した開発に関わるのは今回が初めてです。 この記事では、AIが実装するチームで、企画が「作る前に」何を決めたかを書きます。中心になるのは、ユーザーストーリーごとの 完了条件 と 画面案 です。AIを使った開発で、要件の整理に悩んでいるPO・企画・PMの方に向けて書いています。 連載について この連載では、AIファース",
+    "author": "o_mari",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 2
+  },
+  {
+    "id": "8181b44337de2a3188ffd927",
+    "title": "Hono メンテナの yusukebe さん・usualoma さんのスポンサーになりました",
+    "url": "https://tech.layerx.co.jp/entry/hono-sponsorship",
+    "sourceId": "layerx-engineering-blog",
+    "sourceType": "blog",
+    "publishedAt": "2026-12-21T04:23:11+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "コーポレートエンジニアリング室の @yuya-takeyama です。年末はまた山手線を徒歩で一周したいなと考えています。 Hono へのスポンサーについて コーポレートエンジニアリング室では社内向けのアプリケーション開発において、できる限り使用技術を揃えるということを実践しています。AWS における構成や言語もそうですが、サーバーサイドの Web アプリケーションフレームワークも原則として Hono に統一しています。 使用技術を揃える・減らすことには様々なメリットがありますが、サプライチェーンセキュリティに関する勉強会の中でも以下のような話をしています: LayerX コーポレートエンジニ…",
+    "author": "taketyan",
+    "tags": [],
+    "learningTypes": [
+      "実践事例",
+      "考え方・フレームワーク"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/e28006329018ae20242b9792544afd8b71ec88a8/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftaketyan%2F20261221%2F20261221125330.png"
+  },
+  {
+    "id": "813048dfdd8431647a2e03fa",
+    "title": "「トークン自給率」って知ってますか？ AI時代の新たな経営指標 #LayerX #AI #経営 #新規事業 #起業 #AIエージェント #shorts",
+    "url": "https://www.youtube.com/shorts/F0bhdgEUjRc",
+    "sourceId": "layerx-youtube",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-21T03:30:01+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "",
+    "author": "LayerX 公式",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i3.ytimg.com/vi/F0bhdgEUjRc/hqdefault.jpg",
+    "views": 818
+  },
+  {
+    "id": "93da903baf23769f6d3cbaa0",
+    "title": "【LayerX】AIネイティブ企業への進化を経営陣が振り返り！トークン自給率、セキュリティー、採用強化職種など2027年の展望を明かす／福島良典／松本勇気／福島広造／AIエージェント／AI活用",
+    "url": "https://www.youtube.com/watch?v=kgPKFu0lGK0",
+    "sourceId": "layerx-youtube",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-21T03:00:32+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "LayerX経営陣が2026年の事業・組織の進化を本音で振り返り、2027年の展望を語る座談会【前編】です！ AI活用がオプションではなく「必須」となった2026年。バクラクやAi WorkforceのAIエージェント化、社内オペレーションの徹底的なAIネイティブ化、年間トークン予算を1クォーターで使い切った裏話から、急成長するセキュリティ事業（AgenticSec）の実態まで、AIネイティブ企業へと進化するLayerXのリアルを語り尽くします。 ━━━━━━━━━━━━━━━━━━━━ 📖 福島良典・松本勇気 関連書籍 ━━━━━━━━━━━━━━━━━━━━ ▼福島良典 著『トークノミクス』（日経BP） 2027年1月7日(木)発売（※Kindle版は1月1日(金)先行発売） https://amzn.asia/d/00u9wdU3 ▼松本勇気 著『生成AI「戦力化」の教科書』（日経B",
+    "author": "LayerX 公式",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i4.ytimg.com/vi/kgPKFu0lGK0/hqdefault.jpg",
+    "views": 5453
+  },
+  {
+    "id": "eca4692cd9d425b1b8d7aa6f",
+    "title": "【決断】キャリアは\"あえて決めない\"女性セールスの選択 #LayerX #セールス #キャリア #働き方 #shorts #マネジメント",
+    "url": "https://www.youtube.com/shorts/z3strArB08k",
+    "sourceId": "layerx-youtube",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-21T02:08:33+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "",
+    "author": "LayerX 公式",
+    "tags": [],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i3.ytimg.com/vi/z3strArB08k/hqdefault.jpg",
+    "views": 123
+  },
+  {
+    "id": "5758bb21c5c95bc00be1e48c",
+    "title": "これからは何をどう学ぶ？ 1000記事の学習記録を振り返ってわかった、AIでも変わらない「選び方」と変わった「学び方」 - レバテックLAB",
+    "url": "https://levtech.jp/media/detail_991",
+    "sourceId": "hatena-pdm",
+    "sourceType": "bookmark",
+    "publishedAt": "2026-12-21T01:56:10+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "株式会社LayerX バクラク事業部 ヘルプデスク開発チーム ソフトウェアエンジニア 柴﨑優季 Webサービスやリアルタイム通信サーバーの開発、技術組織のマネジメントを経験した後、2026年10月に株式会社LayerXへ入社。バクラクでAIエージェント関連の機能開発を行う。知らないことを学ぶのが好きで、2010年から学んだこと...",
+    "author": null,
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "bookmarks": 43
+  },
+  {
+    "id": "bf801e2d26bb6c311cf0c992",
+    "title": "Agentic な開発組織を目指して、Devin の上限を $1,600 から $10,000 に上げた話",
+    "url": "https://zenn.dev/team_soda/articles/1d8757ab457911",
+    "sourceId": "zenn-engineeringmanager",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-21T01:00:06+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "",
+    "author": "Maple",
+    "tags": [
+      "AI活用",
+      "EM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 11
+  },
+  {
     "id": "e9cf602dddbb46a1a967f2cc",
     "title": "Re: もし、今からAWSのエミュレーターを選ぶならどれにする？ - カミナシ エンジニアブログ",
     "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/21/080000",
@@ -17,7 +240,29 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 3
+    "bookmarks": 23
+  },
+  {
+    "id": "86132e7cf345c8f868f4693c",
+    "title": "Linc’wellのITエンジニアがPdMに入門して学んだこと",
+    "url": "https://zenn.dev/inodevlw/articles/37131c50608c7f",
+    "sourceId": "zenn-pdm",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-20T18:47:18+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-22T02:37:57+00:00",
+    "description": "",
+    "author": "inoue shinya",
+    "tags": [
+      "PdM"
+    ],
+    "learningTypes": [
+      "考え方・フレームワーク"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 4
   },
   {
     "id": "64c16948698bee918a37d25a",
@@ -37,7 +282,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9eHF1QqbN1A/hqdefault.jpg",
-    "views": 1871
+    "views": 2538
   },
   {
     "id": "4257646b1f188db1d2079576",
@@ -57,7 +302,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 8
+    "likes": 11
   },
   {
     "id": "5f641631c43925457dd36795",
@@ -77,7 +322,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/4eB_eKeE9j8/hqdefault.jpg",
-    "views": 1274
+    "views": 1297
   },
   {
     "id": "70bdde8fe704ec4605b35939",
@@ -100,7 +345,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/kI8FcFVZbps/hqdefault.jpg",
-    "views": 3827
+    "views": 4487
   },
   {
     "id": "7f3d8de8498165ec0306a5e3",
@@ -123,7 +368,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 5
+    "likes": 6
   },
   {
     "id": "33975c1f7cf0d85c374bf367",
@@ -181,7 +426,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 20
+    "bookmarks": 22
   },
   {
     "id": "5db7ec40c9b943b7ef83c7e0",
@@ -199,7 +444,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/lI9L5onUyZo/hqdefault.jpg",
-    "views": 1323
+    "views": 1339
   },
   {
     "id": "69bfe879c8d527c38d0d9ab7",
@@ -219,7 +464,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/zVh1oO0nC2M/hqdefault.jpg",
-    "views": 1364
+    "views": 1408
   },
   {
     "id": "ec8568fd2b88c38a4004d2dd",
@@ -240,7 +485,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 18
+    "likes": 23
   },
   {
     "id": "5ec6128c5664daefcf5531a6",
@@ -340,7 +585,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/X9U-ORW1tuA/hqdefault.jpg",
-    "views": 641
+    "views": 648
   },
   {
     "id": "6c89f3387091c5c366886d1f",
@@ -401,7 +646,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/2rtLhXSkILo/hqdefault.jpg",
-    "views": 1667
+    "views": 1697
   },
   {
     "id": "0e9af8d0a0ceb02df1aeef5f",
@@ -424,7 +669,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/ASQOSHacnS8/hqdefault.jpg",
-    "views": 114232
+    "views": 145839
   },
   {
     "id": "d374ecee381b86a9415c5cd4",
@@ -484,7 +729,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 5
   },
   {
     "id": "31e586b1c9383a1fc31967f3",
@@ -507,7 +752,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 4
+    "likes": 5
   },
   {
     "id": "f634bd47cf54e76c41483c82",
@@ -529,7 +774,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 25
+    "bookmarks": 26
   },
   {
     "id": "e3e4fe5e0e0c33eb1c00455c",
@@ -572,7 +817,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/fWtz2rP38vs/hqdefault.jpg",
-    "views": 30322
+    "views": 32963
   },
   {
     "id": "fc2c06184c9f2531835d45f2",
@@ -593,7 +838,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Rykdy0WpJpE/hqdefault.jpg",
-    "views": 627
+    "views": 655
   },
   {
     "id": "319b568aa409f3f1965d418e",
@@ -637,7 +882,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/jbtGKZANXpE/hqdefault.jpg",
-    "views": 3989
+    "views": 4105
   },
   {
     "id": "a200dad7405ac62fa91fbc1b",
@@ -657,7 +902,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 28
+    "bookmarks": 27
   },
   {
     "id": "c8a1e6b6fdfd9e424d48c307",
@@ -678,7 +923,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 16
+    "likes": 17
   },
   {
     "id": "eb351e2a25903df0dcd5a762",
@@ -761,7 +1006,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 14
+    "likes": 19
   },
   {
     "id": "05f6d199bb86235e4ef0ad7d",
@@ -782,7 +1027,7 @@
     "tagsEstimated": true,
     "thumbnailUrl": null,
     "bookmarks": 49,
-    "likes": 55
+    "likes": 57
   },
   {
     "id": "705ac83bc8f0db37b83cef3d",
@@ -844,7 +1089,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 4
+    "bookmarks": 5
   },
   {
     "id": "3eaf3b4642e184bd201e673c",
@@ -866,7 +1111,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/EUEYiNAKgDU/hqdefault.jpg",
-    "views": 9482
+    "views": 9710
   },
   {
     "id": "38e0dd9c82311e4662cb4680",
@@ -910,7 +1155,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/asPA1ke_c8c/hqdefault.jpg",
-    "views": 61816
+    "views": 63477
   },
   {
     "id": "87728143e14c1c3a967047f2",
@@ -932,7 +1177,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8dj2yt1O2hg/hqdefault.jpg",
-    "views": 39070
+    "views": 41140
   },
   {
     "id": "4ce3681faf3a102165932caf",
@@ -1035,7 +1280,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/sKa9DMZzsj8/hqdefault.jpg",
-    "views": 251
+    "views": 252
   },
   {
     "id": "9f27ab5286cdbecb1810b54b",
@@ -1056,7 +1301,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 4
   },
   {
     "id": "06e88171a314454a3975fdd5",
@@ -1079,7 +1324,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/nkXwyy4G2pU/hqdefault.jpg",
-    "views": 71672
+    "views": 71734
   },
   {
     "id": "ced5b3bf4a39860b5b960aef",
@@ -1117,7 +1362,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wlxIqjlcIBo/hqdefault.jpg",
-    "views": 2969
+    "views": 2972
   },
   {
     "id": "b574e6f619809de9293a6f7c",
@@ -1202,7 +1447,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 5
+    "likes": 6
   },
   {
     "id": "3f5ba59361d208e57a13a84c",
@@ -1243,7 +1488,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 2
+    "likes": 3
   },
   {
     "id": "f20f51e9a07786c5bc93d69e",
@@ -1265,7 +1510,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/xFgrh8J7ENM/hqdefault.jpg",
-    "views": 1825
+    "views": 1843
   },
   {
     "id": "b6243751188d76fef7f5384f",
@@ -1285,7 +1530,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8v15OC98Wx4/hqdefault.jpg",
-    "views": 711
+    "views": 714
   },
   {
     "id": "f08852a8d451c8100b819f86",
@@ -1325,7 +1570,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 29
+    "likes": 30
   },
   {
     "id": "5769a123192d540e38fe323e",
@@ -1389,7 +1634,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 121
+    "bookmarks": 122
   },
   {
     "id": "94947f1fe89d2b69fdae6488",
@@ -1676,7 +1921,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/Y-Gr-wmp9G4/hqdefault.jpg",
-    "views": 4110
+    "views": 4144
   },
   {
     "id": "93408fcc2603855bcb54cdef",
@@ -1698,7 +1943,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Bhjbe9i5tCs/hqdefault.jpg",
-    "views": 5347
+    "views": 5361
   },
   {
     "id": "8a304f157dd9ee615e8a92d3",
@@ -1718,7 +1963,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/NCLFx6cEHbI/hqdefault.jpg",
-    "views": 2352
+    "views": 2361
   },
   {
     "id": "5551197f7ef1471619cf16a6",
@@ -1924,7 +2169,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wFj0jbgSJmU/hqdefault.jpg",
-    "views": 167944
+    "views": 168183
   },
   {
     "id": "3bd2f12227b5250caeccb7a8",
@@ -2212,7 +2457,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/YaYiETcQ8KE/hqdefault.jpg",
-    "views": 90894
+    "views": 90925
   },
   {
     "id": "f381c03582ef9dc659d026ba",
@@ -2338,7 +2583,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 10
+    "likes": 11
   },
   {
     "id": "84fdaa7ff5403b1960b9a85b",
@@ -2756,7 +3001,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9oNvKMd7xJo/hqdefault.jpg",
-    "views": 362297
+    "views": 365670
   },
   {
     "id": "009f6ae1480ffed7f3751baf",
@@ -9911,48 +10156,6 @@
     "likes": 5
   },
   {
-    "id": "3573e0726f7c999d315a9992",
-    "title": "なぜ開発を「財務指標」で測るのか――エンジニアリングに閉じない組織運用【ワンキャリア】 - レバテックLAB",
-    "url": "https://levtech.jp/media/detail_879",
-    "sourceId": "hatena-ai-product",
-    "sourceType": "bookmark",
-    "publishedAt": "2026-06-24T01:42:47+00:00",
-    "lang": "ja",
-    "tab": "ja",
-    "discoveredAt": "2026-10-24T06:15:11+00:00",
-    "description": "株式会社ワンキャリア・執行役員CTO 岩本 俊亮 株式会社データXにて、エンジニアおよびエンジニアリングマネージャーを経験。その後2020年に3人目のエンジニアとして株式会社ワンキャリアへ入社し、プロダクト開発組織の拡大を牽引。2022年の執行役員VPoE就任を経て、現職。 株式会社ワンキャリア・AIガバナンス室 室長 ...",
-    "author": null,
-    "tags": [
-      "EM"
-    ],
-    "learningTypes": [
-      "実践事例"
-    ],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "bookmarks": 17
-  },
-  {
-    "id": "9a00122daaf0545ed78c8f54",
-    "title": "「賞金1000万円」コンテストに「AI番付」 サイバーエージェントが明かす、AIを使い倒させる仕組み作り",
-    "url": "https://www.itmedia.co.jp/business/articles/2606/24/news027.html",
-    "sourceId": "hatena-ai-product",
-    "sourceType": "bookmark",
-    "publishedAt": "2026-06-23T23:53:42+00:00",
-    "lang": "ja",
-    "tab": "ja",
-    "discoveredAt": "2026-10-24T06:15:11+00:00",
-    "description": "本記事の内容は、フリーが6月16日に開催した「freee 統合ワールド 2026 」内で実施されたセッション「【リーダーの本音トーク】AIを使い倒すサイバーエージェントとfreeeは何をしているのか？ 明日から真似できる『組織・人』の育て方」の内容を要約したもの。 生成AIの活用が重要なテーマとなる中、多くの企業が「AIを...",
-    "author": null,
-    "tags": [
-      "AI活用"
-    ],
-    "learningTypes": [],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "bookmarks": 11
-  },
-  {
     "id": "49cdd27fd8dbbd0b77056106",
     "title": "冒険する組織のつくりかた by 安斎 勇樹",
     "url": "https://www.youtube.com/watch?v=64vD8W5mwwI",
@@ -9970,7 +10173,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg",
-    "views": 3618
+    "views": 3628
   },
   {
     "id": "5536684d1446d930455e3ed4",
@@ -10031,7 +10234,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/78Nch4qD-Q0/hqdefault.jpg",
-    "views": 795
+    "views": 798
   },
   {
     "id": "7b73a91721685e5431f5d13c",
