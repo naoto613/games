@@ -1,5 +1,64 @@
 [
   {
+    "id": "73223d1e32520ef0742aa9a8",
+    "title": "AWS re:Invent 2026 のキーノート会場で新モデルの評価を回してきた",
+    "url": "https://tech.layerx.co.jp/entry/aws-reinvent-2026-report",
+    "sourceId": "layerx-engineering-blog",
+    "sourceType": "blog",
+    "publishedAt": "2026-12-29T08:37:46+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-30T01:49:32+00:00",
+    "description": "バクラク事業部 Platform Engineering 部 SRE グループの uehara です。 2026年11月30日から12月4日までラスベガスで開催された「AWS re:Invent 2026」に、LayerX から私を含めた5人のエンジニア (@kanny, @tak, @giwa, @pon) で参加してきました。 弊社では2025年にも re:Invent へ参加しております。以下のレポートもぜひご覧ください。 tech.layerx.co.jp はじめに AWS re:Invent は AWS が主催する世界最大級のテックカンファレンスで、今年は2,900以上のセッションが…",
+    "author": "yuu2634",
+    "tags": [],
+    "learningTypes": [
+      "トレンド・調査"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/9294d135838e70e35b445d94bf47df21af318f27/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyuu2634%2F20261229%2F20261229173040.png"
+  },
+  {
+    "id": "32296d221f5bad7b8e823a74",
+    "title": "Software Factoryのその先へ。バクラク開発チームが自作AIエージェントと目指す「Open Kitchen」",
+    "url": "https://www.youtube.com/watch?v=R4-SzHwwW-U",
+    "sourceId": "layerx-youtube",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-29T04:48:51+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-30T01:49:32+00:00",
+    "description": "LayerX バクラク事業部で内製する Background Coding Agent「haro（ハロ）」のこれまでと、これから。その目指す先は、「Open Kitchen」という考え方でした。 LayerX バクラク事業部では、内製の Background Coding Agent「haro」を日々の開発に使っています。 今では Pull Request の7~8割近くを haro がつくっていますが、始まりは「最強の開発環境が欲しい」という一言でした。 生まれたきっかけ、社内に広がった瞬間、開発の外に広がった使い方、そして「Software Factory」への違和感と「Open Kitchen」という言葉に至るまで。haro の開発と運用を支える sivchari・izumin・itkq の3人が語ります。 ▼目次 00:00 オープニング・自己紹介 00:43 haro の成り立ち",
+    "author": "LayerX 公式",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "実践事例",
+      "考え方・フレームワーク"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i3.ytimg.com/vi/R4-SzHwwW-U/hqdefault.jpg",
+    "views": 2887
+  },
+  {
+    "id": "959567b92954ddd3b6fe6e44",
+    "title": "GoLab 2026 登壇記：Mutation Testing in Go with gomu と現地で学んだこと",
+    "url": "https://tech.layerx.co.jp/entry/golab-2026",
+    "sourceId": "layerx-engineering-blog",
+    "sourceType": "blog",
+    "publishedAt": "2026-12-29T04:31:24+00:00",
+    "lang": "ja",
+    "tab": "layerx",
+    "discoveredAt": "2026-12-30T01:49:32+00:00",
+    "description": "こんにちは。バクラク事業部 の sivchari です。 2026 年 11 月 1 日から 3 日にかけて、イタリアのボローニャで GoLab 2026 が開催されました。僕は「Your tests pass, but do they work? Mutation Testing in Go with gomu」というタイトルで登壇し、参加者としてもワークショップやセッションを楽しんできました。はじめての英語での登壇でもあり、忘れたくないことがたくさんあるので、現地で学んだこと、自分の発表、そして素敵な出会いについて書き残しておきます。 Workshop: Mechanical Sympat…",
+    "author": "sivchari",
+    "tags": [],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/cccdcf8714b7dfba539d9b03b40a8d1726d6d05a/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsivchari%2F20261228%2F20261228221548.jpg"
+  },
+  {
     "id": "43774c162430378e0ed3ac75",
     "title": "AI エージェントと作った勤怠モバイルアプリ。速く作れる時代に、私たちは何を考え、どう動いたか",
     "url": "https://tech.layerx.co.jp/entry/initial-launch-of-attendance-mobile-with-ai",
@@ -60,6 +119,28 @@
     "thumbnailUrl": "https://substack-post-media.s3.amazonaws.com/public/images/b30e7d71-aa98-4639-ae66-ba66192d11d6_1456x1048.png"
   },
   {
+    "id": "04ed2ce1414810819a6830c5",
+    "title": "Oncall at Anthropic: alerts go to an AI agent first",
+    "url": "https://www.youtube.com/shorts/btWcH2HHlUQ",
+    "sourceId": "yt-pragmatic",
+    "sourceType": "youtube",
+    "publishedAt": "2026-12-28T16:00:08+00:00",
+    "lang": "en",
+    "tab": "en",
+    "discoveredAt": "2026-12-30T01:49:32+00:00",
+    "description": "with Katelyn Lesse, Head of Platform, Anthropic See the full episode on The Pragmatic Engineer Podcast",
+    "author": "The Pragmatic Engineer",
+    "tags": [
+      "AI活用"
+    ],
+    "learningTypes": [
+      "インタビュー・対談"
+    ],
+    "tagsEstimated": true,
+    "thumbnailUrl": "https://i3.ytimg.com/vi/btWcH2HHlUQ/hqdefault.jpg",
+    "views": 3165
+  },
+  {
     "id": "6a2229e6afe471d7f887217b",
     "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
     "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
@@ -118,6 +199,27 @@
     "thumbnailUrl": "https://cdn.image.st-hatena.com/image/scale/6b8976166870f84d7c805b135c2ab78e498bf5a6/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fao-show%2F20261225%2F20261225162947.png"
   },
   {
+    "id": "afe1a0be7bfb30787697e6dd",
+    "title": "AI駆動開発はEMを楽にしない。EMの仕事は増える",
+    "url": "https://zenn.dev/kzy04/articles/4982e11e3a11de",
+    "sourceId": "zenn-engineeringmanager",
+    "sourceType": "zenn",
+    "publishedAt": "2026-12-28T00:27:55+00:00",
+    "lang": "ja",
+    "tab": "ja",
+    "discoveredAt": "2026-12-30T01:49:32+00:00",
+    "description": "",
+    "author": "kzy｜EM × AI駆動開発",
+    "tags": [
+      "AI活用",
+      "EM"
+    ],
+    "learningTypes": [],
+    "tagsEstimated": true,
+    "thumbnailUrl": null,
+    "likes": 3
+  },
+  {
     "id": "514c3060ea76ab100bd6cb0e",
     "title": "What Music History Says About AI",
     "url": "https://www.youtube.com/shorts/EnVM0kVMoHg",
@@ -137,7 +239,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/EnVM0kVMoHg/hqdefault.jpg",
-    "views": 1282
+    "views": 1734
   },
   {
     "id": "2be2a06ad8c2d4420b9ac18d",
@@ -159,7 +261,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/T4v1HNh3sy8/hqdefault.jpg",
-    "views": 4148
+    "views": 6203
   },
   {
     "id": "0391d06112b94e493523536f",
@@ -199,7 +301,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/2MJanmkGC7E/hqdefault.jpg",
-    "views": 1097
+    "views": 1109
   },
   {
     "id": "b6e6845af7232e723ff8d8b7",
@@ -240,7 +342,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "bookmarks": 72
+    "bookmarks": 73
   },
   {
     "id": "fcaaf3b7c875e3d1e43881a0",
@@ -252,14 +354,15 @@
     "lang": "ja",
     "tab": "layerx",
     "discoveredAt": "2026-12-26T01:02:43+00:00",
-    "description": "",
+    "description": "メンバーの努力に頼る営業から、誰でも成果を出せる組織へ。LayerXのバクラク事業部 インサイドセールス（IS）統括部では、この1年で「AI GTM」というプロジェクトが動き出しました。 今回は「AI GTM」というプロジェクトの裏側とAI時代のインサイドセールスについて、インサイドセールス統括部長の北朴木（kita）が、プロジェクトを率いるインサイドセールス部長の鎌谷（kamachan）と、開発を担った山室（saenai）に話を聞きました。 ▼出演者とのカジュアル面談はこちらから 北朴木 明里（kita） https://jobs.layerx.co.jp/opendoor/fb65dcb798354ce084c19328b4a9793c/?utm_source=youtube&utm_medium=recruiting_youtube&utm_campaign=opendoor&utm",
     "author": "LayerX 公式",
     "tags": [
       "AI活用"
     ],
     "learningTypes": [],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/SBVuJ4sEg88/hqdefault.jpg"
+    "thumbnailUrl": "https://i4.ytimg.com/vi/SBVuJ4sEg88/hqdefault.jpg",
+    "views": 2293
   },
   {
     "id": "71b0aaf9b54e28c71850534a",
@@ -489,7 +592,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/97Kq9f9rCDA/hqdefault.jpg",
-    "views": 305
+    "views": 328
   },
   {
     "id": "64ecc9357f24afddb1a8a1a7",
@@ -634,7 +737,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/lPZQhJBZIHw/hqdefault.jpg",
-    "views": 4109
+    "views": 4363
   },
   {
     "id": "0ebb2bce86ef845aa9e676a5",
@@ -679,7 +782,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/jYb8SDka3aw/hqdefault.jpg",
-    "views": 18096
+    "views": 20920
   },
   {
     "id": "824e6e0932f2c5274fe4c525",
@@ -762,7 +865,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 47
+    "likes": 49
   },
   {
     "id": "c9556c25b067195db1cb1e0e",
@@ -774,14 +877,17 @@
     "lang": "ja",
     "tab": "layerx",
     "discoveredAt": "2026-12-23T01:13:58+00:00",
-    "description": "",
+    "description": "LayerX経営陣トークの【後編】は、「AI時代の新卒キャリア」と「新卒AI Builder採用」をテーマにお届けします！ 徹底的にAIエージェントの活用を進めるLayerXでは、「なぜ今も、新卒採用に本気で取り組むのか？」「新卒AI Builderとは何か」「もし経営陣が今の就活生だったら、どうキャリアを選ぶのか？」などAI時代の就活とキャリア論を熱く語ります。 ▼【前編】2026年振り返り＆2027年の展望はこちら https://youtu.be/kgPKFu0lGK0?si=JHcE4_W7EkNdw3um ━━━━━━━━━━━━━━━━━━━━ 🚀 新卒AI Builder 採用エントリー受付中！ ━━━━━━━━━━━━━━━━━━━━ 「1日何十億トークン使える会社」で、AIネイティブな未来を一緒につくりませんか？ ▼新卒AI Builder 採用エントリー・詳細はこちら ",
     "author": "LayerX 公式",
     "tags": [
       "AI活用"
     ],
-    "learningTypes": [],
+    "learningTypes": [
+      "トレンド・調査"
+    ],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/BNF4XW50v0I/hqdefault.jpg"
+    "thumbnailUrl": "https://i3.ytimg.com/vi/BNF4XW50v0I/hqdefault.jpg",
+    "views": 73489
   },
   {
     "id": "fd2220515132ff068ceff049",
@@ -865,7 +971,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/5Jw0WFsRhqg/hqdefault.jpg",
-    "views": 2610
+    "views": 2718
   },
   {
     "id": "2969ccd78208233fe7127677",
@@ -907,7 +1013,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/LGdhIficz0s/hqdefault.jpg",
-    "views": 123
+    "views": 128
   },
   {
     "id": "d462c1743f9b937e84ce3ceb",
@@ -967,7 +1073,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/F0bhdgEUjRc/hqdefault.jpg",
-    "views": 1079
+    "views": 1080
   },
   {
     "id": "93da903baf23769f6d3cbaa0",
@@ -979,14 +1085,15 @@
     "lang": "ja",
     "tab": "layerx",
     "discoveredAt": "2026-12-22T02:37:57+00:00",
-    "description": "",
+    "description": "LayerX経営陣が2026年の事業・組織の進化を本音で振り返り、2027年の展望を語る座談会【前編】です！ AI活用がオプションではなく「必須」となった2026年。バクラクやAi WorkforceのAIエージェント化、社内オペレーションの徹底的なAIネイティブ化、年間トークン予算を1クォーターで使い切った裏話から、急成長するセキュリティ事業（AgenticSec）の実態まで、AIネイティブ企業へと進化するLayerXのリアルを語り尽くします。 ━━━━━━━━━━━━━━━━━━━━ 📖 福島良典・松本勇気 関連書籍 ━━━━━━━━━━━━━━━━━━━━ ▼福島良典 著『トークノミクス』（日経BP） 2027年1月7日(木)発売（※Kindle版は1月1日(金)先行発売） https://amzn.asia/d/00u9wdU3 ▼松本勇気 著『生成AI「戦力化」の教科書』（日経B",
     "author": "LayerX 公式",
     "tags": [
       "AI活用"
     ],
     "learningTypes": [],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/kgPKFu0lGK0/hqdefault.jpg"
+    "thumbnailUrl": "https://i4.ytimg.com/vi/kgPKFu0lGK0/hqdefault.jpg",
+    "views": 72999
   },
   {
     "id": "eca4692cd9d425b1b8d7aa6f",
@@ -1004,7 +1111,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/z3strArB08k/hqdefault.jpg",
-    "views": 155
+    "views": 157
   },
   {
     "id": "5758bb21c5c95bc00be1e48c",
@@ -1107,7 +1214,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/9eHF1QqbN1A/hqdefault.jpg",
-    "views": 3089
+    "views": 3126
   },
   {
     "id": "4257646b1f188db1d2079576",
@@ -1170,7 +1277,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/4eB_eKeE9j8/hqdefault.jpg",
-    "views": 1338
+    "views": 1352
   },
   {
     "id": "70bdde8fe704ec4605b35939",
@@ -1182,14 +1289,18 @@
     "lang": "ja",
     "tab": "layerx",
     "discoveredAt": "2026-12-19T00:18:19+00:00",
-    "description": "",
+    "description": "管理職を目指すべきか、ライフイベントとどう両立するか。セールスとしてキャリアを考えるとき、多くの女性が迷うテーマを、マネージャー経験者たちが本音で語りました。マネージャーになって何が変わったのか、プレイングとマネジメントのベストバランス、AIで変わる働き方とは？ ▼出演者とのカジュアル面談はこちらから 西羽 葵（aochan） https://jobs.layerx.co.jp/opendoor/1e0cdd370bae807c9367c8a6726aeb37/?utm_source=youtube&utm_medium=recruiting_youtube&utm_campaign=opendoor&utm_term=20261218_aochan&utm_content=youtube_aochan 藤田佳美（yoshimi) https://jobs.layerx.co.jp/ope",
     "author": "LayerX 公式",
     "tags": [
       "AI活用"
     ],
-    "learningTypes": [],
+    "learningTypes": [
+      "実践事例",
+      "考え方・フレームワーク"
+    ],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/kI8FcFVZbps/hqdefault.jpg"
+    "thumbnailUrl": "https://i4.ytimg.com/vi/kI8FcFVZbps/hqdefault.jpg",
+    "views": 8480
   },
   {
     "id": "7f3d8de8498165ec0306a5e3",
@@ -1288,7 +1399,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/lI9L5onUyZo/hqdefault.jpg",
-    "views": 1381
+    "views": 1385
   },
   {
     "id": "69bfe879c8d527c38d0d9ab7",
@@ -1308,7 +1419,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/zVh1oO0nC2M/hqdefault.jpg",
-    "views": 1490
+    "views": 1496
   },
   {
     "id": "ec8568fd2b88c38a4004d2dd",
@@ -1449,7 +1560,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/X9U-ORW1tuA/hqdefault.jpg",
-    "views": 664
+    "views": 669
   },
   {
     "id": "6c89f3387091c5c366886d1f",
@@ -1510,7 +1621,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/2rtLhXSkILo/hqdefault.jpg",
-    "views": 1736
+    "views": 1741
   },
   {
     "id": "0e9af8d0a0ceb02df1aeef5f",
@@ -1533,7 +1644,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/ASQOSHacnS8/hqdefault.jpg",
-    "views": 159936
+    "views": 161273
   },
   {
     "id": "d374ecee381b86a9415c5cd4",
@@ -1681,7 +1792,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/fWtz2rP38vs/hqdefault.jpg",
-    "views": 38324
+    "views": 39651
   },
   {
     "id": "03b8942690d0569456921a12",
@@ -1722,7 +1833,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i3.ytimg.com/vi/Rykdy0WpJpE/hqdefault.jpg",
-    "views": 707
+    "views": 715
   },
   {
     "id": "6bdebcec2169c74e93da7908",
@@ -1776,16 +1887,18 @@
     "lang": "ja",
     "tab": "layerx",
     "discoveredAt": "2026-12-15T15:21:08+00:00",
-    "description": "",
+    "description": "営業やマーケティングの現場にエンジニアが入り、技術で売上をつくる。そんな、話題の新職種「GTMエンジニア」の仕事を深掘りインタビュー。LayerXのマーケ部門にGTMエンジニアが加わり、どんな変化があったのか。GTMエンジニアは、エンジニアのAI時代のキャリアにどんな可能性をもたらすのか。LayerX、VPoPの飯沼（numashi）、バクラク事業 GTMエンジニアの窪田（kubota_mi）、マーケティング担当の藤原（kou）が語りました。 ▼出演者とのカジュアル面談はこちらから 飯沼広基（numashi） https://jobs.layerx.co.jp/opendoor/29a2f37c11b04b46af40cfa88d3a2e55/?utm_source=youtube&utm_medium=recruiting_youtube&utm_campaign=opendoor&ut",
     "author": "LayerX 公式",
     "tags": [
       "AI活用"
     ],
     "learningTypes": [
-      "実践事例"
+      "実践事例",
+      "インタビュー・対談"
     ],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/jbtGKZANXpE/hqdefault.jpg"
+    "thumbnailUrl": "https://i3.ytimg.com/vi/jbtGKZANXpE/hqdefault.jpg",
+    "views": 4500
   },
   {
     "id": "a200dad7405ac62fa91fbc1b",
@@ -1909,7 +2022,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 19
+    "likes": 20
   },
   {
     "id": "05f6d199bb86235e4ef0ad7d",
@@ -2014,7 +2127,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/EUEYiNAKgDU/hqdefault.jpg",
-    "views": 10209
+    "views": 10254
   },
   {
     "id": "38e0dd9c82311e4662cb4680",
@@ -2058,7 +2171,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i2.ytimg.com/vi/asPA1ke_c8c/hqdefault.jpg",
-    "views": 69025
+    "views": 70976
   },
   {
     "id": "87728143e14c1c3a967047f2",
@@ -2080,7 +2193,7 @@
     ],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i1.ytimg.com/vi/8dj2yt1O2hg/hqdefault.jpg",
-    "views": 47153
+    "views": 48608
   },
   {
     "id": "4ce3681faf3a102165932caf",
@@ -2183,7 +2296,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 3
+    "likes": 4
   },
   {
     "id": "73d86f57315ea6af11afdf9e",
@@ -2301,7 +2414,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": "https://i4.ytimg.com/vi/wlxIqjlcIBo/hqdefault.jpg",
-    "views": 2983
+    "views": 2985
   },
   {
     "id": "b574e6f619809de9293a6f7c",
@@ -4110,7 +4223,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 4
+    "likes": 5
   },
   {
     "id": "d45c76f8c0fbcac30aef586f",
@@ -5238,7 +5351,7 @@
     "tagsEstimated": true,
     "thumbnailUrl": null,
     "bookmarks": 6,
-    "likes": 48
+    "likes": 49
   },
   {
     "id": "5331848cc0b699e7d813bf1b",
@@ -5938,7 +6051,7 @@
     "learningTypes": [],
     "tagsEstimated": true,
     "thumbnailUrl": null,
-    "likes": 62
+    "likes": 63
   },
   {
     "id": "584594248487e31988562816",
@@ -10969,27 +11082,6 @@
     "bookmarks": 80
   },
   {
-    "id": "27ab1f260ef567eef2f136cc",
-    "title": "優秀な人ばかりなのに、組織が重い ── AI時代に複利で膨らむ『認識負債』の話",
-    "url": "https://zenn.dev/canly/articles/0c01a3124b8480",
-    "sourceId": "hatena-em",
-    "sourceType": "bookmark",
-    "publishedAt": "2026-07-01T06:25:35+00:00",
-    "lang": "ja",
-    "tab": "ja",
-    "discoveredAt": "2026-10-20T22:43:29+00:00",
-    "description": "こんにちは、株式会社カンリーの波多野（@hatamasa1988）です。 同じ言葉を使っているのに、話が通じない。 最近、技術負債よりも厄介だと感じている負債の話をします。それが今回書く「認識負債」です。 私はカンリー店舗集客プロダクトのエンジニアリングマネージャー（EM）をしています。前回は「AI時代のEMの仕事は...",
-    "author": null,
-    "tags": [
-      "AI活用",
-      "EM"
-    ],
-    "learningTypes": [],
-    "tagsEstimated": true,
-    "thumbnailUrl": null,
-    "bookmarks": 64
-  },
-  {
     "id": "49cdd27fd8dbbd0b77056106",
     "title": "冒険する組織のつくりかた by 安斎 勇樹",
     "url": "https://www.youtube.com/watch?v=64vD8W5mwwI",
@@ -11006,7 +11098,8 @@
     ],
     "learningTypes": [],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg"
+    "thumbnailUrl": "https://i3.ytimg.com/vi/64vD8W5mwwI/hqdefault.jpg",
+    "views": 3699
   },
   {
     "id": "5536684d1446d930455e3ed4",
@@ -11018,7 +11111,7 @@
     "lang": "ja",
     "tab": "ja",
     "discoveredAt": "2026-10-24T02:47:37+00:00",
-    "description": "",
+    "description": "EMConf JP 2026 Keynote 藤倉 成太氏による講演です",
     "author": "EMConf JP",
     "tags": [
       "AI活用",
@@ -11026,7 +11119,8 @@
     ],
     "learningTypes": [],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/dgVrvWVmusk/hqdefault.jpg"
+    "thumbnailUrl": "https://i1.ytimg.com/vi/dgVrvWVmusk/hqdefault.jpg",
+    "views": 908
   },
   {
     "id": "359d61587ce09cc7e0fe19ca",
@@ -11065,7 +11159,8 @@
     ],
     "learningTypes": [],
     "tagsEstimated": true,
-    "thumbnailUrl": "https://i.ytimg.com/vi/78Nch4qD-Q0/hqdefault.jpg"
+    "thumbnailUrl": "https://i4.ytimg.com/vi/78Nch4qD-Q0/hqdefault.jpg",
+    "views": 801
   },
   {
     "id": "7b73a91721685e5431f5d13c",
